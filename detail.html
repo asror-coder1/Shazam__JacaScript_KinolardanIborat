@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Film Detail</title>
+  </head>
+  <body>
+    <a href="./index.html">Orqaga qaytish</a>
+    <div class="film-detail"></div>
+
+    <script src="films.js"></script>
+    <script>
+      let params = new URLSearchParams(window.location.search);
+      let id = params.get("id");
+
+      let film = films.find((f) => f.id === id);
+
+      if (film) {
+        document.querySelector(".film-detail").innerHTML = `
+        <h1>${film.title}</h1>
+        <img src="${film.poster}" width="300">
+        <p>${film.overview}</p>
+        <p><b>Genres:</b> ${film.genres.join(", ")}</p>
+      `;
+      } 
+ 
+    </script>
+  </body>
+</html>

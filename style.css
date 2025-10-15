@@ -1,0 +1,57 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e2f;
+  color: #fff;
+  margin: 0;
+  padding: 20px;
+}
+
+.boshqaruv {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search,
+.sort {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  background: #2c2c3a;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.list li:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.list img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.film-info {
+  padding: 10px;
+}
